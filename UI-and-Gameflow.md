@@ -2,13 +2,13 @@
 
 ###Main Menu
 
-(IMG)
+![Main Menu](http://orig04.deviantart.net/e317/f/2015/230/1/5/mainmenu_by_koopakrazy85-d965g3n.png)
 
 The main menu is where the program starts, and is the first screen the player will see. Each page will follow a similar format to this first menu, excluding the preliminary setup and main game screens.
 
 ###Options and Credits
 
-(IMG)
+![Options](http://orig07.deviantart.net/0640/f/2015/230/b/6/options_by_koopakrazy85-d965g3i.png)![Credits](http://orig06.deviantart.net/ac01/f/2015/230/9/a/credits_by_koopakrazy85-d965g3v.png)
 
 The options and credits menus are relatively basic, and both navigate back to the main menu exclusively.
 
@@ -24,13 +24,13 @@ The pre-game setup screen allows the user to click-and-drag their ships to any l
 
 The entire main game takes place on this screen, focusing on the opponent's initially-undiscovered grid with a smaller view available at the bottom-left of the player's own ship grid. To the right, there is game information along with the option to pause.
 
-(IMG)
+![Pause](http://orig05.deviantart.net/0802/f/2015/230/f/1/pause_by_koopakrazy85-d965g3d.png)
 
 The pause screen has only two options - 'resume' and 'quit'.
 
 ###Results
 
-(IMG)
+![Results](http://orig07.deviantart.net/f832/f/2015/230/f/7/results_by_koopakrazy85-d965g3a.png)
 
 Once the main game has ended, the results screen appears unprompted by the user confirming a win or loss, and providing the sole option to return to the main menu.
 
