@@ -1,4 +1,4 @@
-[[Welcome to the ShahDalamadur wiki!|Shahdalamadur: Battleships]]
+[[Welcome to the ShahDalamadur wiki!|ShahDalamdur:-Battleships]]
 
 [[UI and Gameflow]]
 
