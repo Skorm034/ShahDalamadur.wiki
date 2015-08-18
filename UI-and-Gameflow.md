@@ -32,7 +32,7 @@ The pause screen has only two options - 'resume' and 'quit'.
 
 (IMG)
 
-Once the main game has ended, the results screen appears unprompted by the user, featuring information from the game (such as saying "Congratulations, you've won!" or "You lose; better luck next time!") and the sole option to return to the main menu.
+Once the main game has ended, the results screen appears unprompted by the user confirming a win or loss, and providing the sole option to return to the main menu.
 
 
 #Gameflow
