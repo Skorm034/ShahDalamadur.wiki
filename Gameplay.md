@@ -13,6 +13,6 @@
 
 
 ### HOW TO PLAY
-In battleship, players alternate turns, using a grid covered by a Fog of War to try and shoot enemy ships. Players do this by left-clicking the grid, the Fog of War then lifts from the grid, revealing what they hit. If they hit an enemy ship, the fog lifts to reveal a ship, and the ship will change to look like it has been hit by a missile, if they miss, the fog of War lifts and reveals the ocean.
+In battleship, players alternate turns, using a grid covered by a Fog of War to try and shoot enemy ships. Players do this by left-clicking the grid, the Fog of War then lifts from that square of the grid, revealing what the player hit. If they hit part enemy ship, the ship will change to look like it has been hit by a missile, if they miss, they reveal the ocean.
 
 If a battleship is hit in all of it's parts, the ship will visibly sink. When a player destroys all 5 of the enemy ships, the Fog of War lifts on both players screens for 3 seconds, then the players will be taken to a "Results" Page.
