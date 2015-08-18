@@ -20,7 +20,7 @@ The pre-game setup screen allows the user to click-and-drag their ships to any l
 
 ###Main Game
 
-(IMG)
+![Main Game](http://orig10.deviantart.net/a2f6/f/2015/230/e/6/game_by_koopakrazy85-d965h60.png)
 
 The entire main game takes place on this screen, focusing on the opponent's initially-undiscovered grid with a smaller view available at the bottom-left of the player's own ship grid. To the right, there is game information along with the option to pause.
 
