@@ -8,7 +8,7 @@ The main menu is where the program starts, and is the first screen the player wi
 
 ###Options and Credits
 
-![Options](http://orig07.deviantart.net/0640/f/2015/230/b/6/options_by_koopakrazy85-d965g3i.png)![Credits](http://orig06.deviantart.net/ac01/f/2015/230/9/a/credits_by_koopakrazy85-d965g3v.png)
+![Options and Credits](http://orig05.deviantart.net/d7b1/f/2015/230/7/c/optionsandcredits_by_koopakrazy85-d965ggx.png)
 
 The options and credits menus are relatively basic, and both navigate back to the main menu exclusively.
 
