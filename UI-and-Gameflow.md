@@ -4,7 +4,7 @@
 
 (IMG)
 
-The game's style resembles early 80's American cartoon graphics, and the user interface is made to suit, having simple and large buttons that stand out clearly. Each page will follow a similar format to the starting menu, excluding the preliminary setup and main game screens.
+The main menu is where the program starts, and is the first screen the player will see. Each page will follow a similar format to this first menu, excluding the preliminary setup and main game screens.
 
 ###Options and Credits
 
