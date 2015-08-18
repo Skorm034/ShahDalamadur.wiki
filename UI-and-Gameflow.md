@@ -14,7 +14,7 @@ The options and credits menus are relatively basic, and both navigate back to th
 
 ###Ship Placement
 
-(IMG)
+![Ship Placement](http://orig06.deviantart.net/c7a3/f/2015/230/a/e/setup_by_koopakrazy85-d965gtg.png)
 
 The pre-game setup screen allows the user to click-and-drag their ships to any location on the grid. Once finished, they may lock-in their ship configuration and continue on to the game proper.
 
