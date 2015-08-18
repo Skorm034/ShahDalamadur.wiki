@@ -43,4 +43,4 @@ The game starts at a menu screen allowing access to options, credits, and the ga
 
 ### Screen Map Flow Chart
 
-(IMG)
+![Screen map](http://orig11.deviantart.net/7fe6/f/2015/229/2/0/flow_chart_by_koopakrazy85-d965f10.png)
